@@ -73,12 +73,23 @@ python gui.py
 
 The workbench starts with an example query. Use **Run Query** to compile and execute it, **Load Example** to load `examples/valid.sql`, or **Clear** to reset the editor. You can also run a query with **Ctrl+Enter**.
 
+### Browser query page
+
+Start the local browser interface from the repository root:
+
+```bash
+python web.py
+```
+
+The browser opens automatically and displays a sample query result. If it does not, visit `http://127.0.0.1:8000`. Enter a `SELECT` query and choose **Run query** to see its results. Stop the server with **Ctrl+C** in the terminal.
+
 ## Directory Structure
 
 ```text
 minisql/
 |-- main.py                 # Command-line interface and interactive shell
 |-- gui.py                  # Tkinter query workbench
+|-- web.py                  # Local browser query page
 |-- minisql/                # Compiler and execution engine
 |   |-- lexer.py            # Scanner and tokenization
 |   |-- parser.py           # Recursive-descent parser
